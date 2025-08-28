@@ -1,0 +1,7 @@
+spring:
+  profiles:
+    active: dev
+
+jwt:
+  secret: 1aa0c79ecc748740dce374be391ece2d9db6819605bf80ffe90bae41149c36e3ce1d7f7e4ee519b768dd2a24f2638931390b1f99b355f4553b2bb5cb20dba0d9
+  expiration-ms: 86400000
